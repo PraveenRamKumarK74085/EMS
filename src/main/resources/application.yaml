@@ -1,0 +1,23 @@
+spring:
+  application:
+    name: employee
+
+  datasource:
+#    url: jdbc:mysql://localhost:3306/employee
+#    username: root
+#    password: root
+#    driver-class-name: com.mysql.cj.jdbc.Driver
+    username: root
+    password: root
+
+  h2:
+    console:
+      enabled: true
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+server:
+  port: 8081
